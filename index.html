@@ -215,6 +215,28 @@ footer{text-align:center;padding:22px 16px;background:var(--blue);color:#fff;mar
   .card.point-item{padding:52px 20px 22px}
   .btn{padding:12px 20px}
 }
+/* ===== 参考サイトから取り入れた要素 ===== */
+.eyebrow-en{display:block;text-align:center;color:var(--teal-light);font-weight:800;letter-spacing:.18em;font-size:13px;margin-bottom:6px}
+.hero-badges{margin-top:16px;display:flex;gap:8px;justify-content:center;flex-wrap:wrap}
+.hero-badges span{background:rgba(255,255,255,.92);color:var(--teal);font-weight:800;border-radius:999px;padding:4px 14px;font-size:14px}
+.notice{max-width:1100px;margin:28px auto 0;padding:0 16px}
+.notice-inner{background:#fff;border:2px solid var(--mint);border-radius:var(--radius);box-shadow:var(--shadow);padding:18px 22px}
+.notice h2{font-size:20px;text-align:left;margin:0 0 8px;color:var(--teal)}
+.notice ul{margin:0;padding-left:1.2em}
+.norate-box{max-width:820px;margin:26px auto 0;background:var(--mint-soft);border-radius:var(--radius);padding:20px 24px;text-align:left}
+.norate-box strong{color:var(--teal)}
+.price-tag{display:inline-block;background:var(--mint);color:var(--teal);font-weight:800;border-radius:999px;padding:2px 14px;font-size:14px;margin-bottom:10px}
+.price-card ul{text-align:left;max-width:300px;margin:14px auto 0;padding-left:1.2em;color:var(--muted);font-size:15px}
+.ranking-lead{text-align:center;color:var(--muted);max-width:760px;margin:-14px auto 24px}
+.footer-info{font-size:14px;line-height:1.9;margin-bottom:8px}
+.mobile-cta{display:none;padding:0}
+@media (max-width:767px){
+  body{padding-bottom:64px}
+  .mobile-cta{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:1001;background:#fff;border-top:1px solid #dfe9e7;box-shadow:0 -2px 10px rgba(0,0,0,.08)}
+  .mobile-cta a{flex:1;text-align:center;padding:14px 4px;color:var(--teal);font-weight:800;text-decoration:none;font-size:15px}
+  .mobile-cta a+a{border-left:1px solid #e6eeee}
+  .mobile-cta a.primary{background:var(--teal);color:#fff}
+}
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
   *{transition:none!important}
@@ -236,6 +258,7 @@ footer{text-align:center;padding:22px 16px;background:var(--blue);color:#fff;mar
     <a href="#雰囲気">当店の雰囲気</a>
     <a href="#料金">料金システム</a>
     <a href="#ランキング">ランキング</a>
+    <a href="#faq">よくある質問</a>
     <a href="#アクセス">アクセス</a>
     <a href="#問い合わせ">予約・問い合わせ</a>
   </div>
@@ -247,6 +270,9 @@ footer{text-align:center;padding:22px 16px;background:var(--blue);color:#fff;mar
     <p class="eyebrow">🔰 初心者歓迎・ノーレート雀荘</p>
     <h1>しん＆けん</h1>
     <p>大山駅から徒歩1分。<br>初めてでも、自分のペースで楽しめる麻雀のお店です。</p>
+    <div class="hero-badges" aria-label="当店の特徴">
+      <span>賭けない</span><span>全卓禁煙</span><span>初心者卓あり</span>
+    </div>
     <div class="hero-actions">
       <a class="btn btn-primary" href="#料金">料金を見る</a>
       <a class="btn btn-ghost" href="#流れ">初めての流れ</a>
@@ -264,9 +290,22 @@ footer{text-align:center;padding:22px 16px;background:var(--blue);color:#fff;mar
   </div>
 </div>
 
+<!-- お知らせ -->
+<div class="notice" aria-label="お知らせ">
+  <div class="notice-inner">
+    <h2>お知らせ</h2>
+    <ul>
+      <li>定休日は<strong>月・火</strong>です。営業時間は11:00〜23:00です。</li>
+      <!-- TODO: 年末年始の営業日が確定したらここに書いてください -->
+      <li>年末年始の営業日は <span class="tbd">確認中</span> です。決まり次第こちらでお知らせします。</li>
+    </ul>
+  </div>
+</div>
+
 <!-- 紹介＋安心 -->
 <section id="紹介">
-  <h2 class="h2-beginner">初心者に優しいお店です！</h2>
+  <span class="eyebrow-en">FOR BEGINNER</span>
+  <h2 class="h2-beginner">麻雀を始めたいけど、どこへ行けばいいの？</h2>
   <div class="sprout">
     <img src="https://ringo1033.github.io/test001/Copilot_20260510_160708.png" alt="" loading="lazy">
   </div>
@@ -277,6 +316,10 @@ footer{text-align:center;padding:22px 16px;background:var(--blue);color:#fff;mar
     “覚えたい”“楽しみたい”という気持ちに寄り添いながら、スタッフが丁寧にサポートします。<br>
     やさしい雰囲気の中で、気軽に麻雀を始めてみませんか。
   </p>
+  <div class="norate-box">
+    <strong>「ノーレート」って何？</strong><br>
+    お金を賭けずに、麻雀そのものを楽しむお店のことです。勝ち負けでお金が動かないので、初めての方でも気軽に打てます。当店は全卓禁煙で、喫煙室をご用意しています。
+  </div>
 
   <div id="安心">
     <h2>6つの安心ポイント</h2>
@@ -344,10 +387,17 @@ footer{text-align:center;padding:22px 16px;background:var(--blue);color:#fff;mar
   <h2>料金システム</h2>
   <div class="cards">
     <div class="card price-card">
+      <span class="price-tag">初めての方・お試しに</span>
       <h3>1ゲーム</h3>
       <p class="price">500<small>円</small></p>
+      <ul>
+        <li>初心者卓でゆっくり打てます</li>
+        <li>点数計算はスタッフがサポート</li>
+        <li>全卓禁煙（喫煙室あり）</li>
+      </ul>
     </div>
     <div class="card price-card">
+      <span class="price-tag">グループでじっくり</span>
       <h3>セット</h3>
       <p class="price">1,600<small>円</small></p>
       <!-- TODO: セットの内容（ゲーム数・時間など）が確定したらここに書いてください -->
@@ -357,7 +407,9 @@ footer{text-align:center;padding:22px 16px;background:var(--blue);color:#fff;mar
 </section>
 
 <section id="ランキング">
+  <span class="eyebrow-en">RANKING</span>
   <h2>ランキング</h2>
+  <p class="ranking-lead">デイリーは今日、月間は今月の成績の合計です。ご自身の成績は、下の「個人成績」からログインして確認できます。</p>
   <h3>デイリーランキング（TOP3）</h3>
   <div class="table-wrap">
     <table>
@@ -408,6 +460,18 @@ footer{text-align:center;padding:22px 16px;background:var(--blue);color:#fff;mar
       <p>いいえ。当店はノーレート雀荘です。お金を賭けずに、気軽に麻雀を楽しめます。</p>
     </details>
     <details>
+      <summary>「ノーレート」とはどういう意味ですか？</summary>
+      <p>お金を賭けずに麻雀を楽しむことです。お金のやり取りがないので、初心者の方でも安心して打てます。</p>
+    </details>
+    <details>
+      <summary>自分の成績は確認できますか？</summary>
+      <p>ログインIDをお持ちの方は、このページの「個人成績」から対局数や平均順位、総スコアを確認できます。</p>
+    </details>
+    <details>
+      <summary>駅からは近いですか？</summary>
+      <p>東武東上線「大山駅」から徒歩1分です。詳しくは下の「アクセス」をご覧ください。</p>
+    </details>
+    <details>
       <summary>たばこの煙が苦手です。</summary>
       <p>全卓禁煙です。喫煙される方向けに、喫煙室をご用意しています。</p>
     </details>
@@ -415,6 +479,7 @@ footer{text-align:center;padding:22px 16px;background:var(--blue);color:#fff;mar
 </section>
 
 <section id="アクセス">
+  <span class="eyebrow-en">ACCESS</span>
   <h2>アクセス</h2>
   <div class="access-wrap">
     <div class="access-text">
@@ -446,8 +511,20 @@ footer{text-align:center;padding:22px 16px;background:var(--blue);color:#fff;mar
 </section>
 
 <footer>
+  <div class="footer-info">
+    ノーレート雀荘しん＆けん<br>
+    東京都板橋区大山町4-1（東武東上線「大山駅」徒歩1分）<br>
+    営業時間 11:00〜23:00 ／ 定休日 月・火
+  </div>
   © 2026 ノーレート雀荘しん＆けん
 </footer>
+
+<!-- スマホ用固定導線（電話番号が確定したら電話ボタンに差し替え可能） -->
+<nav class="mobile-cta" aria-label="スマホ用メニュー">
+  <a href="#料金">料金を見る</a>
+  <a href="#流れ">初めての流れ</a>
+  <a class="primary" href="#アクセス">アクセス</a>
+</nav>
 
 <!-- Supabase JS -->
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js"></script>
@@ -468,13 +545,26 @@ function formatScore(value) {
 }
 
 // ランキング表示
-// TODO: games テーブルに日付の列（created_at など）がある場合、
-// デイリーは「今日分」、月間は「今月分」で絞り込むと正しいランキングになります。
-// 現在は元のコードと同じく、全対局の合計で表示しています。
+// games テーブルに created_at（対局日時）がある場合は、
+// デイリー＝今日（日本時間）、月間＝今月（日本時間）で絞り込みます。
+// created_at が無い場合は、元のコードと同じく全対局の合計で表示します。
+function jstDateKey(date) {
+  return new Intl.DateTimeFormat('en-CA', {
+    timeZone: 'Asia/Tokyo', year: 'numeric', month: '2-digit', day: '2-digit'
+  }).format(date);
+}
+
 async function loadRankings() {
-  const { data, error } = await client
+  let { data, error } = await client
     .from('games')
-    .select('score, player_id, players ( name )');
+    .select('score, player_id, created_at, players ( name )');
+  const hasDate = !error;
+
+  if (error) {
+    ({ data, error } = await client
+      .from('games')
+      .select('score, player_id, players ( name )'));
+  }
 
   if (error) {
     console.error('ランキングの取得に失敗しました', error);
@@ -482,8 +572,22 @@ async function loadRankings() {
     showRankingMessage('monthly-ranking', 'ランキングを読み込めませんでした。');
     return;
   }
-  renderRanking('daily-ranking', data || [], 3);
-  renderRanking('monthly-ranking', data || [], 5);
+
+  const rows = data || [];
+  if (!hasDate) {
+    renderRanking('daily-ranking', rows, 3);
+    renderRanking('monthly-ranking', rows, 5);
+    return;
+  }
+
+  const todayKey = jstDateKey(new Date());
+  const monthKey = todayKey.slice(0, 7);
+  const dated = rows.filter(row => row.created_at && !Number.isNaN(Date.parse(row.created_at)));
+  const dailyRows = dated.filter(row => jstDateKey(new Date(row.created_at)) === todayKey);
+  const monthlyRows = dated.filter(row => jstDateKey(new Date(row.created_at)).slice(0, 7) === monthKey);
+
+  renderRanking('daily-ranking', dailyRows, 3, '今日の成績はまだ登録されていません。');
+  renderRanking('monthly-ranking', monthlyRows, 5, '今月の成績はまだ登録されていません。');
 }
 
 function showRankingMessage(elementId, message) {
@@ -491,28 +595,29 @@ function showRankingMessage(elementId, message) {
     `<tr><td colspan="3" class="empty-message">${escapeHtml(message)}</td></tr>`;
 }
 
-function renderRanking(elementId, data, limit) {
+function renderRanking(elementId, data, limit, emptyMessage = 'まだ成績が登録されていません。') {
   const scoreMap = {};
   data.forEach(row => {
     if (!row.players) return;
-    const name = row.players.name;
-    scoreMap[name] = (scoreMap[name] || 0) + Number(row.score || 0);
+    const key = String(row.player_id ?? row.players.name);
+    if (!scoreMap[key]) scoreMap[key] = { name: row.players.name, total: 0 };
+    scoreMap[key].total += Number(row.score || 0);
   });
 
-  const sorted = Object.entries(scoreMap)
-    .sort((a, b) => b[1] - a[1])
+  const sorted = Object.values(scoreMap)
+    .sort((a, b) => b.total - a.total)
     .slice(0, limit);
 
   if (sorted.length === 0) {
-    showRankingMessage(elementId, 'まだ成績が登録されていません。');
+    showRankingMessage(elementId, emptyMessage);
     return;
   }
 
   document.getElementById(elementId).innerHTML = sorted.map((item, index) => `
     <tr>
       <td>${index + 1}</td>
-      <td>${escapeHtml(item[0])}</td>
-      <td>${formatScore(item[1])}</td>
+      <td>${escapeHtml(item.name)}</td>
+      <td>${formatScore(item.total)}</td>
     </tr>
   `).join('');
 }
